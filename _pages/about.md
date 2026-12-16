@@ -1,39 +1,64 @@
 ---
 permalink: /
 title: "About Me"
+excerpt: "About Me"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am Xilong Zhao (赵禧龙), a Ph.D. student in computer science at the [Artificial Intelligence Institute](https://ai.sjtu.edu.cn/) of [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/). I work with Prof. Yaohui Jin at OMNILab.
+I am a Ph.D. student at [Artificial Intelligence Institute](https://ai.sjtu.edu.cn/), [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/). My research interests include Large Language Model (LLM) related Retrieval-Augmented Generation (RAG) research and Agent research. I also have some research on Graph Neural Network (GNN) and Gaussian Process (GP). Download my CV [(Chinese version)](/files/Xilong-Zhao-CV-ZH.pdf)
 
-I study how language models plan and verify multi-step tasks. In chemistry, I work on agents that plan synthesis routes and on training models to generate experimental procedures. I am particularly interested in how feedback from tools, structural constraints and expert judgments can improve model behavior.
+<!-- You can find my CV here:[Xilong Zhao's Curriculum Vitae](../assets/) -->
+Email: zhaoxilong@sjtu.edu.cn ([Email Me](mailto:zhaoxilong@sjtu.edu.cn))
 
-[Email me](mailto:zhaoxilong@sjtu.edu.cn) · [Download my CV in Chinese](/files/Xilong-Zhao-CV-ZH.pdf)
+Research Interests
+======
+Large Language Model | Retrieval-Augmented Generation | AI Agents | LLM Post-training | Graph Neural Network | Gaussian Process
 
-## Selected research
+Educational Experience
+======
+* M.S. and Ph.D. in Computer Science, Shanghai Jiao Tong University, 2022-2028 (Expected), GPA 3.95/4.0
+* B.S. in Computer Science, Shanghai Jiao Tong University, 2018-2022
 
-* **[Planning and tool use in chemistry](/projects/)** — I developed a retrosynthesis agent that uses molecular formulas, text and density functional theory features to plan routes. I also studied how the agent can adapt to new tools with limited feedback.
-* **[ChemSyn](/publications/#chemsyn)** — I used structural constraints to construct preference pairs for post-training and evaluated generated procedures against expert judgments.
-* **[BAI-Law-13B](/projects/a/)** — I led training data selection and LawBench evaluation for a Chinese legal language model and contributed to its training strategy.
+Honors and Awards
+======
+* National Scholarship (Top 0.2% national-wide)
+* A-Level Excellence Scholarship (Top 1% in CS Dept.)
+* Outstanding Graduate of Shanghai Jiao Tong University
 
-My earlier [publications](/publications/) cover graph reinforcement learning, Gaussian processes, tabular learning and ranking.
+Work Experience
+======
+* Applied Scientist Intern, Amazon Web Services AI Shanghai Lablet, 2022.2 - 2022.8
 
-## Education and honors
+   **Topic**: Graph Neural Networks, Data Mining       **Advisor**: Quan Gan
 
-* **Shanghai Jiao Tong University** — Combined M.S./Ph.D. program in Computer Science, 2022–present. Expected graduation in March 2028. GPA 3.95/4.0.
-* **Shanghai Jiao Tong University** — B.S. in Computer Science, 2018–2022. National Scholarship, A-Level Excellence Scholarship and Outstanding Graduate honors.
+Research Experience
+======
+* Researcher, OMNILab, 2022.09 - present
 
-## Experience
+   **Topic**: Large Language Models **Advisor**: Yaohui Jin
 
-* **OMNILab**, Researcher · September 2022–present. Language models and AI agents with Yaohui Jin.
-* **Amazon Web Services AI Shanghai Lablet**, Applied Scientist Intern · February–August 2022. I worked with Quan Gan on graph neural networks for click-through rate prediction using tabular data.
-* **APEXLab**, Researcher · July 2021–June 2022. Data mining with Weinan Zhang.
-* **MVIGLab**, Researcher · November 2019–July 2021. Computer vision with Cewu Lu.
+* Researcher, APEXLab, 2021.07 - 2022.06
 
-## Technical skills
+   **Topic**:  Data Mining  **Advisor**: Weinan Zhang
 
-* **Model training** — Python, C++, PyTorch, DeepSpeed, LLaMA-Factory and OpenRLHF. Supervised fine-tuning, preference optimization and multi-GPU training.
-* **Agents and retrieval** — LangGraph, LangChain and LlamaIndex. Tool use, multi-agent coordination, retrieval-augmented generation and evaluation.
+* Researcher, MVIGLab, 2019.11 - 2021.07
+
+   **Topic**: Computer Vision **Advisor**: Cewu Lu
+
+Selected Research
+======
+* [Multi-step retrosynthesis agent](/projects/#retrosynthesis) — I developed an agent that plans synthesis routes and adapts to new tools using a few feedback examples.
+* [ChemSyn](/publications/#chemsyn) — I trained language models to generate experimental procedures using structural constraints and evaluated them against expert judgments.
+* [Chemistry question answering](/projects/#chemistry-qa) — I built a retrieval system that links answers in multi-turn conversations to the original literature.
+
+Skills
+======
+* Programming language: Python, C++
+* Pytorch
+* LLM fine-tuning
+* RAG
+* Preference optimization (DPO) and multi-GPU training with DeepSpeed, LLaMA-Factory and OpenRLHF
+* Agent development and retrieval with LangGraph, LangChain and LlamaIndex

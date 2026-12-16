@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Xilong Zhao"
 title_separator          : "-"
 name                     : &name "Xilong Zhao"
-description              : &description "Xilong Zhao studies language model post-training, tool use and multi-step planning at Shanghai Jiao Tong University."
+description              : &description "Ph.D. student at Artificial Intelligence Institute, Shanghai Jiao Tong University. My research interests include Large Language Model (LLM) related Retrieval-Augmented Generation (RAG) research and Agent research."
 url                      : https://Billzxl.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Billzxl/Billzxl.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Xilong Zhao 赵禧龙"
   avatar           : "photo_new.png"
-  bio              : "Ph.D. student at SJTU working on LLM post-training and AI agents."
+  bio              : "Ph.D. student at Artificial Intelligence Institute, SJTU, specializing in LLM, GNN and GP. "
   location         : "China"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
