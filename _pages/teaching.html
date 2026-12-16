@@ -5,8 +5,16 @@ permalink: /projects/
 author_profile: true
 ---
 
-{% include base_path %}
+<h2>Multi-step retrosynthesis agent</h2>
+<p><strong>January–June 2026</strong></p>
+<p>I developed a language model agent that works backward from a target molecule to plan a synthesis route. I combined molecular formulas, text and density functional theory features in a multimodal reasoning model and built a memory module to support planning across steps.</p>
+<p>When the agent encounters a new tool, its existing instructions may no longer work. I designed modules to identify the mismatch and predict how proposed changes to the instructions would affect execution. The agent uses a small number of feedback examples to adapt its skills.</p>
 
-{% for post in site.projects reversed %}
-  {% include archive-single.html %}
+<h2>Source-grounded question answering for chemistry</h2>
+<p><strong>Shanghai Jiao Tong University and 汇像智能</strong> · February–May 2025</p>
+<p>I led corpus cleaning and built a vector index for chemistry literature. I implemented multi-turn question answering with citations so users could trace answers back to the source documents.</p>
+
+{% for project in site.projects reversed %}
+<h2><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h2>
+{{ project.content }}
 {% endfor %}
